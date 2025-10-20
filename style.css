@@ -61,7 +61,7 @@ body {
     font-weight: 700;
 }
 
-.cartao:hover .cartao_conteudo {
+.cartao.active .cartao_conteudo {
     transform: rotateY(180deg);
 }
 
@@ -86,7 +86,7 @@ footer {
     position: fixed;
     bottom: 0;
     width: 100%;
-    heigth: 2rem;
+    height: 2rem;
 }
 
 footer p {
@@ -101,7 +101,8 @@ footer p {
     }
 
     .cartao {
-        flex: 1 0 calc(100% - 1rem);
+        flex: 1 0 calc(40% - 1rem);
+        heigth:45vw;
     }
 
     .cartao_conteudo h3 {
